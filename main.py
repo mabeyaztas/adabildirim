@@ -245,7 +245,7 @@ async def check_spawn_timers(context: ContextTypes.DEFAULT_TYPE):
 
 
 def main():
-  TOKEN = "8835047696:AAHcZgGQczV4Qla20K3EkWmR3d4Axs4Pi4A"
+  TOKEN = "TELEGRAMTOKENXXXX"
 
   application = ApplicationBuilder().token(TOKEN).build()
 
